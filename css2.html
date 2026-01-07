@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Contract Form</title>
+        <h1>Welcome!!</h1>
+        <style>
+            body{
+                font-family: Arial;
+                background-color: bisque;
+            }
+            .form-container{
+                width: 400px;
+                margin:70px auto;
+                background: white;
+                padding: 50px;
+                border-radius: 30px;
+                box-shadow: 0 5px 10px rgba(0, 0, 1, 0.1);
+            }
+            h1{
+                text-align: center;
+                color: blueviolet;
+            }
+            h2{
+                text-align: center;
+            }
+           
+            input,textarea{
+                width: 100%;
+                padding: 10px;
+                margin: 10px 0;
+                border: 1px solid black;
+                border-radius: 5px;
+            }
+            button{
+                display: block;
+                margin: auto;
+                background-color: aquamarine;
+                color: rgb(0, 255, 30);
+                padding: 10px 15px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                text-align: center;
+            }
+            button:hover{
+                background-color: antiquewhite;
+            }
+        
+        </style>
+    </head>
+    <body>
+        <div class="form-container">
+            <h2>Contact Us</h2>
+            <form>
+                <input type="text" placeholder="Name" required>
+                <input type="email" placeholder="Email@123" required>
+                <select name="Role">
+                    <option>Select Role</option>
+                    <option>Software engineer</option>
+                    <option>Analyst</option>
+                    <option>Testeing</option>
+                </select><br>
+
+                <button type="submit">submit</button>
+                
+            </form>
+        
+        </div>
+    </body>
+</html>
